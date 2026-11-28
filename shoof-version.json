@@ -1,10 +1,10 @@
 {
- "versionCode": 101,
- "versionName": "2.89",
- "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.89.apk",
- "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.89.apk",
- "apk": "shoof-2.89.apk",
+ "versionCode": 102,
+ "versionName": "2.90",
+ "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.90.apk",
+ "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.90.apk",
+ "apk": "shoof-2.90.apk",
  "size": 486769,
- "sha256_16": "f0d4665185d8dbb9",
- "notes": "نقل البث إلى ريلوي جديد، تحديث روابط التشغيل، وتحسين دمج المواسم والتصنيفات والبوسترات."
+ "sha256_16": "d355c91db94a9dff",
+ "notes": "إصلاح التحديث داخل التطبيق: تثبيت مباشر عبر PackageInstaller بلا إعادة تنزيل متكررة، مع البث على ريلوي جديد."
 }

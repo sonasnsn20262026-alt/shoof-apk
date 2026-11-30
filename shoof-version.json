@@ -1,10 +1,10 @@
 {
- "versionCode": 103,
- "versionName": "2.91",
- "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.91.apk",
- "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.91.apk",
- "apk": "shoof-2.91.apk",
- "size": 490865,
- "sha256_16": "9904ab0747eda989",
- "notes": "إحماء البث قبل فتح المشغّل، شاشة انتظار تحميل حتى التشغيل، إخفاء علامة التشغيل أثناء اللعب وظهورها عند اللمس، واستقرار عام."
+ "versionCode": 102,
+ "versionName": "2.90",
+ "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.90.apk",
+ "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.90.apk",
+ "apk": "shoof-2.90.apk",
+ "size": 486769,
+ "sha256_16": "d355c91db94a9dff",
+ "notes": "إيقاف حلقة التحديث على النسخة 2.90 مؤقتًا حتى تثبيت 2.92 يدويًا؛ التحديث داخل التطبيق يعمل بعدها مباشرة."
 }

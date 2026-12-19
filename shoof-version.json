@@ -1,10 +1,10 @@
 {
- "versionCode": 104,
- "versionName": "2.92",
- "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.92.apk",
- "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.92.apk",
- "apk": "shoof-2.92.apk",
+ "versionCode": 105,
+ "versionName": "2.93",
+ "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.93.apk",
+ "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.93.apk",
+ "apk": "shoof-2.93.apk",
  "size": 486817,
- "sha256_16": "558b183618ffb0b5",
- "notes": "رابط البث يُقرأ من إعداد خارجي (config.json) ويمكن تغييره دون إعادة بناء التطبيق."
+ "sha256_16": "5a468b9a96725274",
+ "notes": "رابط البث خارجي قابل للتغيير من config.json دون إعادة بناء التطبيق."
 }

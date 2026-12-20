@@ -1,10 +1,10 @@
 {
- "versionCode": 105,
- "versionName": "2.93",
- "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.93.apk",
- "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.93.apk",
- "apk": "shoof-2.93.apk",
+ "versionCode": 106,
+ "versionName": "2.94",
+ "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.94.apk",
+ "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.94.apk",
+ "apk": "shoof-2.94.apk",
  "size": 486817,
- "sha256_16": "5a468b9a96725274",
- "notes": "رابط البث خارجي قابل للتغيير من config.json دون إعادة بناء التطبيق."
+ "sha256_16": "d80b2010bc8239f4",
+ "notes": "إصلاح بطء بدء البث وانقطاعه: تسريع الاتصال وإعادة محاولة تلقائية عند انقطاع الشبكة."
 }

@@ -1,10 +1,10 @@
 {
- "versionCode": 107,
- "versionName": "2.95",
- "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.95.apk",
- "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.95.apk",
- "apk": "shoof-2.95.apk",
- "size": 486817,
- "sha256_16": "d676e821bc9e1c71",
- "notes": "إصلاح البث: استخدام الخادم العامل الحالي بدل خادم متوقف، ودعم تغييره من stream_config.json"
+ "versionCode": 108,
+ "versionName": "2.96",
+ "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.96.apk",
+ "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.96.apk",
+ "apk": "shoof-2.96.apk",
+ "size": 495009,
+ "sha256_16": "b5bdc116aa7e16f9",
+ "notes": "إصلاح البث + إضاءة عالية أثناء الفيديو مع استعادتها + كاش آخر 3 فيديوهات للعمل بلا إنترنت + تكبير كلمة شوف في الأيقونة"
 }

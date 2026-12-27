@@ -1,10 +1,10 @@
 {
- "versionCode": 108,
- "versionName": "2.96",
- "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.96.apk",
- "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.96.apk",
- "apk": "shoof-2.96.apk",
- "size": 495009,
- "sha256_16": "0459da51771cbeab",
- "notes": "إصلاح البث + إضاءة عالية أثناء الفيديو مع استعادتها + كاش آخر 3 فيديوهات للعمل بلا إنترنت + تكبير كلمة شوف في الأيقونة"
+  "versionCode": 109,
+  "versionName": "2.97",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.97.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.97.apk",
+  "apk": "shoof-2.97.apk",
+  "size": 495009,
+  "sha256_16": "cdc0ceaad3eccbfb",
+  "notes": "إيقاف حركة السلايدر + عرض 30 عمل لكل تصنيف + كارت المزيد لعرض كل الأعمال"
 }

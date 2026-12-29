@@ -1,10 +1,10 @@
 {
-  "versionCode": 118,
-  "versionName": "2.106",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.106.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.106.apk",
-  "apk": "shoof-2.106.apk",
+  "versionCode": 119,
+  "versionName": "2.107",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.107.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.107.apk",
+  "apk": "shoof-2.107.apk",
   "size": 499105,
-  "sha256_16": "e61ee03afa3d3af2",
-  "notes": "إصدار 2.106: نفق Pinggy متوافق مع Android وفحص حالة الخادم قبل تشغيل المشغل"
+  "sha256_16": "69de83f6cf159da6",
+  "notes": "إصدار 2.107: يبقي رسالة قطع خادم البث ظاهرة ولا يخفيها بعد فحص الاتصال"
 }

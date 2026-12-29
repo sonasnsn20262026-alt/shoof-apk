@@ -1,10 +1,10 @@
 {
-  "versionCode": 110,
-  "versionName": "2.98",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.98.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.98.apk",
-  "apk": "shoof-2.98.apk",
-  "size": 495009,
-  "sha256_16": "f97060c64ab8392b",
-  "notes": "إصدار موقّع: إصلاح البث وتحديث إعداد الرابط والكاش"
+  "versionCode": 111,
+  "versionName": "2.99",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.99.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.99.apk",
+  "apk": "shoof-2.99.apk",
+  "size": 499105,
+  "sha256_16": "b71ff20a1cda6a30",
+  "notes": "إصدار 2.99: fallback للبث وإعادة الاتصال تلقائيًا من الإعداد الخارجي"
 }

@@ -1,10 +1,10 @@
 {
-  "versionCode": 121,
-  "versionName": "2.109",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.109.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.109.apk",
-  "apk": "shoof-2.109.apk",
+  "versionCode": 122,
+  "versionName": "2.110",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.110.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.110.apk",
+  "apk": "shoof-2.110.apk",
   "size": 499105,
-  "sha256_16": "9aa750893729ed37",
-  "notes": "إصدار 2.109: استخدام الإعداد الخارجي كصدر رابط البث حتى لا يبقى رابط قديم في الكاش"
+  "sha256_16": "5059f7c6dbf88a7d",
+  "notes": "إصدار 2.110: إضاءة الشاشة أثناء التشغيل ≈85% بدل 100%"
 }

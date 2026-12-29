@@ -1,10 +1,10 @@
 {
-    "versionCode": 124,
-    "versionName": "2.112",
-    "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.112.apk",
-    "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.112.apk",
-    "apk": "shoof-2.112.apk",
-    "size": 499105,
-    "sha256_16": "335c17f4a6858cde",
-    "notes": "إصدار 2.112: API-first للبث، mid/ch، ونفق تلقائي"
+  "versionCode": 125,
+  "versionName": "2.113",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.113.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.113.apk",
+  "apk": "shoof-2.113.apk",
+  "size": 499105,
+  "sha256_16": "b838d2370d50c6f9",
+  "notes": "إصدار 2.113: API-first للتحديث، mid/ch للبث، ونفق حديث"
 }

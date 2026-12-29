@@ -1,10 +1,10 @@
 {
-  "versionCode": 113,
-  "versionName": "2.101",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.101.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.101.apk",
-  "apk": "shoof-2.101.apk",
+  "versionCode": 114,
+  "versionName": "2.102",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.102.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.102.apk",
+  "apk": "shoof-2.102.apk",
   "size": 499105,
-  "sha256_16": "fdfd644296b4aea3",
-  "notes": "إصدار 2.101: كاش مؤجل بعد نجاح تشغيل البث وحل تعارض MediaPlayer"
+  "sha256_16": "ad55e33b3134be13",
+  "notes": "إصدار 2.102: cache إعداد البث يُرفض إن كان الرابط غير صحيحة وإعادة فحص force عند الخطأ"
 }

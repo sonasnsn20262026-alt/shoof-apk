@@ -1,10 +1,10 @@
 {
-  "versionCode": 128,
-  "versionName": "2.116",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.116.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.116.apk",
-  "apk": "shoof-2.116.apk",
+  "versionCode": 129,
+  "versionName": "2.117",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.117.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.117.apk",
+  "apk": "shoof-2.117.apk",
   "size": 499105,
-  "sha256_16": "a97b269d3bd9baa8",
-  "notes": "إصدار 2.116: بث حصري عبر Railway بدون Prized/Pinggy"
+  "sha256_16": "be1a477447c88245",
+  "notes": "إصدار 2.117: البث على Railway المستقل الجديد"
 }

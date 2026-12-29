@@ -1,10 +1,10 @@
 {
-  "versionCode": 109,
-  "versionName": "2.97",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.97.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.97.apk",
-  "apk": "shoof-2.97.apk",
+  "versionCode": 110,
+  "versionName": "2.98",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.98.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.98.apk",
+  "apk": "shoof-2.98.apk",
   "size": 495009,
-  "sha256_16": "cdc0ceaad3eccbfb",
-  "notes": "إيقاف حركة السلايدر + عرض 30 عمل لكل تصنيف + كارت المزيد لعرض كل الأعمال"
+  "sha256_16": "f97060c64ab8392b",
+  "notes": "إصدار موقّع: إصلاح البث وتحديث إعداد الرابط والكاش"
 }

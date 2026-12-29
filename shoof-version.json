@@ -1,10 +1,10 @@
 {
-  "versionCode": 127,
-  "versionName": "2.115",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.115.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.115.apk",
-  "apk": "shoof-2.115.apk",
+  "versionCode": 128,
+  "versionName": "2.116",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.116.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.116.apk",
+  "apk": "shoof-2.116.apk",
   "size": 499105,
-  "sha256_16": "640a60955d985264",
-  "notes": "إصدار 2.115: استرجاع الدقيقة عند العودة + كاش 3 حلقات بالتتابع"
+  "sha256_16": "a97b269d3bd9baa8",
+  "notes": "إصدار 2.116: بث حصري عبر Railway بدون Prized/Pinggy"
 }

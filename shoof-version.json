@@ -1,10 +1,10 @@
 {
-  "versionCode": 130,
-  "versionName": "2.118",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.118.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.118.apk",
-  "apk": "shoof-2.118.apk",
+  "versionCode": 131,
+  "versionName": "2.119",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.119.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.119.apk",
+  "apk": "shoof-2.119.apk",
   "size": 499105,
-  "sha256_16": "bfb7739ebc89d423",
-  "notes": "إصدار 2.118: إصلاح الست موناليزا وباقي الأعمال بخطي mid/ch"
+  "sha256_16": "ccecbd29859a6f7b",
+  "notes": "إصدار 2.119: message_id الصحيح لكل القنوات وإصلاح الأعمال المختلطة"
 }

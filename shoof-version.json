@@ -1,10 +1,10 @@
 {
-  "versionCode": 131,
-  "versionName": "2.119",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.119.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.119.apk",
-  "apk": "shoof-2.119.apk",
+  "versionCode": 132,
+  "versionName": "2.120",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.120.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.120.apk",
+  "apk": "shoof-2.120.apk",
   "size": 499105,
-  "sha256_16": "ccecbd29859a6f7b",
-  "notes": "إصدار 2.119: message_id الصحيح لكل القنوات وإصلاح الأعمال المختلطة"
+  "sha256_16": "00fd2baab77df813",
+  "notes": "إصدار 2.120: cache أولي 1MB وكاش 3 حلقات واسترجاع الموضع"
 }

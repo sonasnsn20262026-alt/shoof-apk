@@ -1,10 +1,10 @@
 {
-  "versionCode": 116,
-  "versionName": "2.104",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.104.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.104.apk",
-  "apk": "shoof-2.104.apk",
+  "versionCode": 117,
+  "versionName": "2.105",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.105.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.105.apk",
+  "apk": "shoof-2.105.apk",
   "size": 499105,
-  "sha256_16": "d92d73fb5c4c0796",
-  "notes": "إصدار 2.104: تحذير واضح عند قطع خادم البث وقراءة الإعداد عبر API"
+  "sha256_16": "2ba8722b6b00f9f9",
+  "notes": "إصدار 2.105: فحص خادم البث قبل المشغل وإظهار قطع الاتصال فورًا"
 }

@@ -1,10 +1,10 @@
 {
-  "versionCode": 119,
-  "versionName": "2.107",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.107.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.107.apk",
-  "apk": "shoof-2.107.apk",
+  "versionCode": 120,
+  "versionName": "2.108",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.108.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.108.apk",
+  "apk": "shoof-2.108.apk",
   "size": 499105,
-  "sha256_16": "69de83f6cf159da6",
-  "notes": "إصدار 2.107: يبقي رسالة قطع خادم البث ظاهرة ولا يخفيها بعد فحص الاتصال"
+  "sha256_16": "02bf83cc0477c1aa",
+  "notes": "إصدار 2.108: تشغيل MediaPlayer مباشر بعد إصلاح Range ومنع الفحص المزدوج"
 }

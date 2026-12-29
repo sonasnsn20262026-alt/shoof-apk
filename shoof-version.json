@@ -1,10 +1,10 @@
 {
-  "versionCode": 132,
-  "versionName": "2.120",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.120.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.120.apk",
-  "apk": "shoof-2.120.apk",
+  "versionCode": 133,
+  "versionName": "2.121",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.121.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.121.apk",
+  "apk": "shoof-2.121.apk",
   "size": 499105,
-  "sha256_16": "00fd2baab77df813",
-  "notes": "إصدار 2.120: cache أولي 1MB وكاش 3 حلقات واسترجاع الموضع"
+  "sha256_16": "417d715a7df606ba",
+  "notes": "إصدار 2.121: إزالة تكرار الحلقات واختيار mid الأحدث"
 }

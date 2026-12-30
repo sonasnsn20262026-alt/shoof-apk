@@ -1,10 +1,10 @@
 {
-  "versionCode": 137,
-  "versionName": "2.125",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.125.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.125.apk",
-  "apk": "shoof-2.125.apk",
+  "versionCode": 138,
+  "versionName": "2.126",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.126.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.126.apk",
+  "apk": "shoof-2.126.apk",
   "size": 499105,
-  "sha256_16": "43b61a96f39b3568",
-  "notes": "إصدار 2.125: API-first للـcatalog وRailway بلا fallbacks قديمة"
+  "sha256_16": "f88b35da206f2f6d",
+  "notes": "إصدار 2.126: خريطة MID ثابتة للست موناليزا"
 }

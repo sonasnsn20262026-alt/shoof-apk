@@ -1,10 +1,10 @@
 {
-  "versionCode": 134,
-  "versionName": "2.122",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.122.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.122.apk",
-  "apk": "shoof-2.122.apk",
+  "versionCode": 135,
+  "versionName": "2.123",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.123.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.123.apk",
+  "apk": "shoof-2.123.apk",
   "size": 499105,
-  "sha256_16": "fd9a412d43273b7c",
-  "notes": "إصدار 2.122: كسر كاش الكتالوج وأعمال النص والموناليزا"
+  "sha256_16": "7b14fdc6d8b32ee5",
+  "notes": "إصدار 2.123: ربط التطبيق بخادم Railway وإصلاح cache"
 }

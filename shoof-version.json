@@ -1,10 +1,10 @@
 {
-  "versionCode": 136,
-  "versionName": "2.124",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.124.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.124.apk",
-  "apk": "shoof-2.124.apk",
+  "versionCode": 137,
+  "versionName": "2.125",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.125.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.125.apk",
+  "apk": "shoof-2.125.apk",
   "size": 499105,
-  "sha256_16": "ecae040fcfaf22f7",
-  "notes": "إصدار 2.124: تحديث دائم للكتالوج وموازنة مداخل موناليزا"
+  "sha256_16": "43b61a96f39b3568",
+  "notes": "إصدار 2.125: API-first للـcatalog وRailway بلا fallbacks قديمة"
 }

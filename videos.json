@@ -42404,5 +42404,50 @@
   "height": 0,
   "duration": 0,
   "date": "2026-11-25T20:13:41"
+ },
+ {
+  "id": "shoofcima:5079",
+  "mid": 5079,
+  "message_id": 5079,
+  "title": "الاخوة الحلقة 2",
+  "series": "الاخوة",
+  "episode": 2,
+  "file_id": "BAACAgQAAyEGAATS7MsnAAIT12s2dZCNpyh9D7ouiXNkJCDcQfKeAAKBJQACf7-4UfQKoFtCkzenHgQ",
+  "size": 37689506,
+  "ch": "shoofcima",
+  "width": 0,
+  "height": 0,
+  "duration": 0,
+  "date": "2026-12-31T15:32:32.608747+00:00"
+ },
+ {
+  "id": "shoofcima:5080",
+  "mid": 5080,
+  "message_id": 5080,
+  "title": "المنظمة الحلقة 36",
+  "series": "المنظمة",
+  "episode": 36,
+  "file_id": "BAACAgQAAyEGAATS7MsnAAIT2Gs2decFx1wVazsSRd2YGtkooHm-AAKCJQACf7-4UZ8ZSF5sM0MtHgQ",
+  "size": 107994014,
+  "ch": "shoofcima",
+  "width": 0,
+  "height": 0,
+  "duration": 0,
+  "date": "2026-12-31T15:33:59.321295+00:00"
+ },
+ {
+  "id": "shoofcima:5081",
+  "mid": 5081,
+  "message_id": 5081,
+  "title": "الست اومور الحلقة 1",
+  "series": "الست اومور",
+  "episode": 1,
+  "file_id": "BAACAgQAAyEGAATS7MsnAAIT2Ws2eRRmEsw2cResWW13bE6mwcotAAKRJQACf7-4UYgI6_IyXvQzHgQ",
+  "size": 39069546,
+  "ch": "shoofcima",
+  "width": 0,
+  "height": 0,
+  "duration": 0,
+  "date": "2026-12-31T15:47:32.459718+00:00"
  }
 ]

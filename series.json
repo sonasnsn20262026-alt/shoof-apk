@@ -2,13 +2,33 @@
  "built_at": "",
  "series": [
   {
+   "name": "الاخوة",
+   "base_name": "الاخوة",
+   "season": 1,
+   "slug": "al-akhwa-c1000001",
+   "poster": "",
+   "episodes_count": 1,
+   "eps": 1,
+   "genre": "",
+   "category": "مسلسلات تركية مدبلجة",
+   "source": "u3seq",
+   "source_category": "",
+   "origin": "",
+   "is_movie": false,
+   "lang": "",
+   "last_updated": "",
+   "label": "",
+   "last_ep": 1,
+   "last_date": "2026-12-31T11:05:17.706263+00:00"
+  },
+  {
    "name": "لعبة الحياة",
    "base_name": "لعبة الحياة",
    "season": 1,
    "slug": "لعبة-الحياة-c101d346",
    "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-luebat-alhayah-yam.jpg",
-   "episodes_count": 6,
-   "eps": 6,
+   "episodes_count": 27,
+   "eps": 27,
    "genre": "",
    "category": "مسلسلات تركية مدبلجة",
    "source": "yam-dubbed",
@@ -18,8 +38,8 @@
    "lang": "",
    "last_updated": "",
    "label": "",
-   "last_ep": 6,
-   "last_date": "2026-12-25T21:22:01.007614+00:00"
+   "last_ep": 27,
+   "last_date": "2026-12-31T10:40:43.707660+00:00"
   },
   {
    "name": "الوصال",
@@ -87,8 +107,8 @@
    "season": 1,
    "slug": "احتمال-حب-4546",
    "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%A7%D8%AD%D8%AA%D9%85%D8%A7%D9%84-%D8%AD%D8%A8.jpg",
-   "episodes_count": 126,
-   "eps": 126,
+   "episodes_count": 130,
+   "eps": 130,
    "genre": "",
    "category": "مسلسلات تركية مدبلجة",
    "source": "telegram",
@@ -98,8 +118,8 @@
    "lang": "",
    "last_updated": "",
    "label": "",
-   "last_ep": 126,
-   "last_date": "2026-12-31T06:26:07.460855+00:00"
+   "last_ep": 130,
+   "last_date": "2026-12-31T08:52:17.290147+00:00"
   },
   {
    "name": "مازلت في 17",
@@ -127,8 +147,8 @@
    "season": 1,
    "slug": "ابواب-القدر-مدبلج",
    "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/tr-%D8%A7%D8%A8%D9%88%D8%A7%D8%A8-%D8%A7%D9%84%D9%82%D8%AF%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%85-2.jpg",
-   "episodes_count": 3,
-   "eps": 3,
+   "episodes_count": 5,
+   "eps": 5,
    "genre": "",
    "category": "مسلسلات تركية مدبلجة",
    "source": "telegram",
@@ -139,7 +159,7 @@
    "last_updated": "",
    "label": "مدبلج",
    "last_ep": 10,
-   "last_date": "2026-11-23T11:44:09.383156+00:00"
+   "last_date": "2026-12-31T09:21:35.171257+00:00"
   },
   {
    "name": "فاطمة الموسم الاول",
@@ -147,8 +167,8 @@
    "season": 1,
    "slug": "فاطمة-الموسم-الاول-8274463a",
    "poster": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/posters/fix-fatma-s1.jpg",
-   "episodes_count": 172,
-   "eps": 172,
+   "episodes_count": 90,
+   "eps": 90,
    "genre": "",
    "category": "مسلسلات تركية مدبلجة",
    "source": "telegram",
@@ -159,7 +179,7 @@
    "last_updated": "",
    "label": "",
    "last_ep": 90,
-   "last_date": "2026-11-18T09:08:11"
+   "last_date": "2026-12-31T11:01:57.081776+00:00"
   },
   {
    "name": "ورود وذنوب",

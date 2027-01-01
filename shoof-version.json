@@ -1,10 +1,10 @@
 {
-  "versionCode": 139,
-  "versionName": "2.127",
-  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.127.apk",
-  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.127.apk",
-  "apk": "shoof-2.127.apk",
+  "versionCode": 140,
+  "versionName": "2.128",
+  "url": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.128.apk",
+  "mirror": "https://raw.githubusercontent.com/sonasnsn20262026-alt/shoof-apk/main/shoof-2.128.apk",
+  "apk": "shoof-2.128.apk",
   "size": 503201,
-  "sha256_16": "2d69e9139991bf65",
-  "notes": "إصدار 2.127: إصلاح تعليق التقديم/التأخير والانتقال داخل الفيديو"
+  "sha256_16": "4e6e8f43a367d099",
+  "notes": "إصدار 2.128: قفزات بلا تعليق وتنظيف الطلبات المعلّقة عند تغيير الحلقة"
 }
